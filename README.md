@@ -14,6 +14,10 @@ I built this Python model to explore how a change at one bus affects voltage and
 | Higher demand | 75 | 0 | 0.9672 | 2.91 |
 | Local solar | 60 | 20 | 0.9821 | 1.67 |
 
+| Bus 3 voltage | Real power losses |
+| :---: | :---: |
+| ![Bus 3 voltage by scenario](voltage.png) | ![Network losses by scenario](losses.png) |
+
 With solar supplying 20 MW locally, Bus 3 draws 40 MW of real power from the network. Less current flows through the lines feeding Bus 3, reducing their resistive losses.
 
 ## How the model works
